@@ -1,0 +1,12 @@
+test_charge_sign (test_adsorption.TestAdsorption.test_charge_sign) ... ok
+test_lj_min (test_adsorption.TestAdsorption.test_lj_min) ... ok
+test_mc (test_adsorption.TestAdsorption.test_mc) ... ok
+test_pressure_groups (test_adsorption.TestAdsorption.test_pressure_groups) ... ok
+test_sips_reduces_to_langmuir (test_adsorption.TestAdsorption.test_sips_reduces_to_langmuir) ... ok
+test_temperature (test_adsorption.TestAdsorption.test_temperature) ... ok
+test_zero_loading (test_adsorption.TestAdsorption.test_zero_loading) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.079s
+
+OK

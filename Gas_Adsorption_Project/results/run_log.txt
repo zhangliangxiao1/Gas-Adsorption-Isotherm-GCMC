@@ -1,0 +1,13 @@
+Raw observations: 272; unique-pressure rows: 253
+ temperature_K      model  test_RMSE  test_R2
+           293   Langmuir   0.275286 0.921685
+           293 Freundlich   0.142478 0.979022
+           293       Sips   0.009594 0.999905
+           313   Langmuir   0.253397 0.932684
+           313 Freundlich   0.102608 0.988962
+           313       Sips   0.014904 0.999767
+           333   Langmuir   0.190518 0.959856
+           333 Freundlich   0.101656 0.988571
+           333       Sips   0.020920 0.999516
+Qst range: 35.243–43.022 kJ/mol
+GCMC mean absolute occupancy error: 0.000767; max: 0.002448
